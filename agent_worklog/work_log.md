@@ -15,6 +15,66 @@ keep the `sleep_scoring` folder and `sleep_scoring_dash3.0` environment names
 but adapt the user prefix and clone location. Default to the two newest dates;
 search older entries by date anchor rather than reading every archive.
 
+## 2026-12-10
+
+### JOSS desk rejection: investigation and reconsideration plan (Claude Code, Claude Opus 5.5; effort/token budget not reported)
+
+- Rachel Kurchin, the Track 2 Associate Editor-in-Chief, rejected
+  [#11574](https://github.com/openjournals/joss-reviews/issues/11574) on
+  2026-12-10 UTC (labels `pre-review`, `rejected`). "Out of scope" is the
+  bot's label. Her stated reason was that no published paper uses the software
+  yet, and she expects the paper to be in scope on resubmission once one is
+  out. She never answered the maintainer's 2026-11-18 question about what
+  evidence of external use JOSS accepts.
+- Cause of the miss: since March 2026, JOSS's
+  [pre-review screening criteria](https://joss.readthedocs.io/en/latest/submitting.html#pre-review-screening-criteria)
+  make "Demonstrated research impact" a must-meet gate. They state that
+  aspirational future use is not sufficient. `paper/README.md` paraphrased the
+  pre-2026 wording ("or credible near-term significance") and called the
+  section the weakest. It should have been treated as a blocker, given the
+  2026-10-18 finding that nothing citable existed. Before any future venue
+  submission, check the live hard gates.
+- The decision is consistent with practice: about 20 Track 2 desk rejections
+  between November and December 2026 cite the same gate, from Kurchin and from
+  Kevin Moerman. Examples are #11435, #11437, #11567, #11577 and #11572.
+  #11429 was rejected even with a preprint, and #11563 (Daniel Katz) shows
+  that training and presentations don't count. Of 55 `query-scope`
+  escalations since April 2026, all 37 decided ones were rejected.
+- Opening for reconsideration: the gate says private-workflow adoption "is
+  acceptable but must be demonstrated to the editorial team". It does not say
+  how; "a PI confirms it" is our inference, not a stated procedure.
+  Precedents: #11572 (Kurchin reopened it after pushback and sent it to
+  `query scope`), #11563 (reopened within an hour), and #11369 (same
+  argument, pending when checked).
+- Literature check of the Europe PMC full text: no paper or preprint names the
+  app, its Zenodo DOIs or sDREAMER. Every program sleep paper with readable
+  methods scored in Viewpoint SleepScore: Dietz 2023 *PNAS*, Cankar 2024
+  *Cell Reports*, Hauglund 2025 *Cell*, Kjaerby 2025 *iScience* and Jacobsen
+  2026 *eLife*. Kjaerby 2025 has early app users among its authors.
+  - The maintainer read Deng et al. 2026 *Neuron*: it was received in
+    July 2022 and used MATLAB and "Lunion Stage", which predates the app.
+    Program papers can lag about four years.
+  - Unchecked: Kroesbergen et al. 2024 (bioRxiv blocks automated fetches)
+    and the source of the LG-Sleep training labels (Sartipi).
+- Actions taken by the maintainer: posted in the program's Teams channel
+  asking about manuscripts in preparation that used the app. Verena Untiet
+  agreed to email Kurchin (rkurchin@cmu.edu, from her GitHub profile)
+  confirming her group's use, and received the issue link, the clause quote
+  and suggested contents. A follow-up note said there is no guarantee and
+  that PI email is not a stated JOSS procedure.
+- JOSS bans AI for conversational exchanges between authors and editors, so
+  the maintainer writes the #11574 reply; Claude only checks it against the
+  policy.
+- Verification:
+  - `gh issue view`/`gh api` on #11574 and the issues cited above.
+  - `gh search issues` for Track 2 rejections and `query-scope` outcomes.
+  - `gh api` fetch of `openjournals/joss` `docs/submitting.md` (last changed
+    2026-11-24).
+  - Europe PMC REST search and NCBI `efetch` full-text scans of the listed
+    papers.
+  - `treaty validate` and `git diff --check`. Only docs changed:
+    `paper.md`, `paper.bib` and app code are untouched.
+
 ## 2026-11-10
 
 ### JOSS pre-review: length cut and poster claim removed (Claude Code, Claude Opus 5.5; effort/token budget not reported)
@@ -35,7 +95,8 @@ search older entries by date anchor rather than reading every archive.
   The section now rests on the usage figures.
 - The issue's paper branch is blank, so the bot builds from `main`: the
   change must reach `main` before `@editorialbot generate pdf`.
-- Verification: `gh issue view 11574 --repo openjournals/joss-reviews`,
+- Verification:
+  `gh issue view 11574 --repo openjournals/joss-reviews`,
   `wc -w`-equivalent word counts before and after, and `git diff --check`.
   The PDF was not re-rendered locally.
 - Review PDF refreshed from the `JOSS draft PDF` run 42854878313 (success)

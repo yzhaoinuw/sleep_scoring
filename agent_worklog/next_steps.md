@@ -32,10 +32,11 @@ in `../project_overview.md` and `dash_app_cookbook.md`.
 - Next feature work belongs on `active-quiet-wake`: permanent Active/Quiet Wake
   annotations (keys 5/6) and optional EMG detection after stats-model scoring.
   Keep the experiment separate from the official branches.
-- JOSS pre-review is open at `openjournals/joss-reviews#11574`. The track
-  editor's length and poster-citation requests are addressed on
-  `publication`; deliver to `dev` and `main`, then reply on the issue with
-  `@editorialbot generate pdf` (the bot builds from `main`).
+- JOSS desk-rejected `openjournals/joss-reviews#11574` on 2026-12-10 because
+  no published research uses the app yet. Verena Untiet agreed to email the
+  editor confirming her group's use. After she sends it, the maintainer posts
+  a reconsideration request on #11574; Claude checks the draft against the
+  policy. See [JOSS Paper](#joss-paper-desk-rejected-2026-12-10).
 - Keep the full-path video-association fix for a later app-source-only update
   based on the published v0.17.1 package.
 - Continue the REM-within-Wake statistical-model experiment.
@@ -166,7 +167,30 @@ setup and need no repository DOI metadata changes, but each published release
 still requires Zenodo record verification. Zenodo record 21748495 also carries
 the NIH grant `U19NS128613`.
 
-### JOSS Paper (submitted 2026-10-20)
+### JOSS Paper (desk-rejected 2026-12-10)
+
+Current plan (see the 2026-12-10 work log):
+
+- [ ] Wait for Verena Untiet's confirmation email to Rachel Kurchin
+  (rkurchin@cmu.edu), with the maintainer in cc.
+- [ ] Then the maintainer writes a reply on #11574 (no AI-written text: JOSS
+  policy). It should quote the private-workflow clause, mention the email,
+  note the roughly four-year publication lag (Deng et al. 2026 *Neuron*,
+  received in 2022), and ask for a `query scope` review, as in #11572. Allow a
+  week before nudging.
+- [ ] Collect replies from the Teams channel: manuscripts in preparation
+  that used the app. Ask authors to name it in their methods, cite the concept
+  DOI `10.5281/zenodo.21748494`, and post a preprint on submission. One
+  preprint meets the gate outright.
+- [ ] Still unchecked: Kroesbergen et al. 2024 bioRxiv (Riesselmann, Kovács
+  and Nielsen are authors) and how the LG-Sleep training labels were made
+  (Sartipi).
+- [ ] If the reconsideration fails, resubmit after a preprint or paper
+  exists. JOSS suggests waiting six months or more and stating what changed.
+  Update the Research impact statement with the new evidence; the rest of
+  the manuscript can stay.
+
+History:
 
 The manuscript was finalized for submission on 2026-10-20: the maintainer
 reviewed the full rendered PDF, Acknowledgments are final, and no inline

@@ -1,6 +1,9 @@
 # JOSS Paper
 
-**Status: submitted to JOSS on 2026-10-20** (software version v0.17.6).
+**Status: desk-rejected by JOSS on 2026-12-10** for lacking published
+research use (submitted 2026-10-20 with v0.17.6). Reconsideration is being
+sought; see the JOSS Paper section of
+[`agent_worklog/next_steps.md`](../agent_worklog/next_steps.md).
 
 **Review PDF:** [Read the current manuscript](Sleep_Scoring_App_JOSS_Manuscript_2026-11-10.pdf).
 The JOSS manuscript PDF is already included in `paper/` for collaborators to
@@ -100,9 +103,12 @@ checked on 2026-10-07.
 - **Software design** must explain tradeoffs and architecture, not only
   features. That is why it explains, for example, the local server inside a
   desktop window and how updates flow between the interface and the server.
-- **Research impact statement** needs evidence of realized impact
-  (publications, users, integrations) or credible near-term significance.
-  This is currently the weakest section; see the open items below.
+- **Research impact statement** must show realized research use. Since
+  March 2026 this is a must-meet pre-review gate: references in papers or
+  preprints, documented adoption by other groups, or private-workflow use
+  "demonstrated to the editorial team". Aspirational future use is not
+  sufficient. The earlier "credible near-term significance" wording is
+  outdated. This gap caused the 2026-12-10 desk rejection.
 - **AI usage disclosure** is mandatory, even when no AI tools were used.
 
 ### Software scope: why sDREAMER is still mentioned
@@ -256,6 +262,9 @@ rebuild date.
   preprints, or datasets scored with the app are published yet. The
   uncited poster mention was removed on 2026-11-10, so the section rests on
   usage figures. Add publications here if any appear during review.
+  Rechecked 2026-12-10 in Europe PMC full text: still none. Program papers
+  published so far scored in Viewpoint SleepScore. This gap caused the desk
+  rejection: JOSS's research-impact gate is mandatory.
 - **PyTorch reference.** `paszke2019pytorch` has no DOI (Crossref has none,
   as usual for NeurIPS proceedings). On 2026-10-18 it was checked against the
   [NeurIPS proceedings page](https://proceedings.neurips.cc/paper/2019/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html)
@@ -293,6 +302,8 @@ rebuild date.
   conference posters mentioned in the Research impact statement, and cut the
   paper to about 1,750 words. Both done: the poster sentence was removed
   because no poster details are on record, and the paper was trimmed.
+  Desk-rejected 2026-12-10 for lacking published research use; a
+  reconsideration request is pending (see `next_steps.md`).
 - [ ] At acceptance, archive the final release on Zenodo, confirm it shows
   the paper's title, and update the `sleepscoring_zenodo` title in
   `paper.bib` to match.
