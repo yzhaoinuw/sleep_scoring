@@ -15,6 +15,62 @@ keep the `sleep_scoring` folder and `sleep_scoring_dash3.0` environment names
 but adapt the user prefix and clone location. Default to the two newest dates;
 search older entries by date anchor rather than reading every archive.
 
+## 2026-12-16
+
+### JOSS editorial-team discussion; Nedergaard paper may cite the app (Claude Code, Claude Opus 5.5; effort/token budget not reported)
+
+- Kurchin replied on #11574 on 2026-12-16 (US time; 2026-12-17T03:17Z): the
+  reconsideration request raises "a reasonable point", and she has started a
+  discussion with the broader editorial team, with no promise of when or
+  whether a clear answer will come. The rejection still stands.
+- The maintainer acknowledged the reply with a thumbs-up only; a thank-you
+  comment was judged unnecessary. The planned 2026-12-18 nudge is dropped.
+- Maiken Nedergaard (program lead) told the maintainer that a paper of hers
+  may be accepted soon and could cite the app. The maintainer sent her the
+  exact citation text and link (drafted in another Claude session). Once it
+  is published or preprinted, that paper is direct evidence for the JOSS
+  research-impact gate.
+- Verification: `gh api repos/openjournals/joss-reviews/issues/11574/comments`
+  (comment author and timestamp).
+
+## 2026-12-11
+
+### JOSS reconsideration request posted (Claude Code, Claude Opus 5.5; effort/token budget not reported)
+
+- Verena Untiet emailed Kurchin a signed letter (University of Copenhagen
+  letterhead, dated 2026-12-11). It says the app is the first step of her
+  group's analysis since July 2023 and that about eight researchers use it,
+  each scoring 100–150 h a year (800–1,200 h for the group). Several
+  manuscripts that rely on it are in preparation.
+- The letter's "about eight" counts only current active users in her lab.
+  The maintainer's 2026-11-10 comment on #11574 called the channel's roughly
+  30 members "about 30 users", so the gap had to be explained on the thread.
+  The posted reply says the 30 is channel membership, including past and
+  current users in other labs.
+- Decided against seeking another PI letter to back up a count of 30. Several
+  of those users have left and the figure is channel membership, so no PI can
+  vouch for it. A second letter is worth getting only to show use by another
+  group, and only if Kurchin reopens the submission or asks for evidence.
+- The maintainer posted the reply on 2026-12-11
+  ([comment](https://github.com/openjournals/joss-reviews/issues/11574#issuecomment-7632729925)).
+  It quotes the private-workflow clause, notes that the 2026-11-18 question
+  about acceptable evidence went unanswered, mentions the letter, cites the
+  four-year lag of Deng et al. 2026 *Neuron* (doi:10.1016/j.neuron.2026.03.029)
+  without claiming that paper used the app, and asks her to reopen and
+  reconsider or to say what evidence would meet the clause.
+- Deviation from the 2026-12-10 plan: the maintainer wrote the arguments and
+  draft, and at their request Claude polished the wording. The maintainer then
+  reworked it in their own words before posting. The maintainer dropped the
+  #11572 reference as too imposing. Correction to their recollection: #11572
+  had not failed; it was still open under `query-scope` review on 2026-12-11.
+- Verification:
+  - `gh issue view 11574` and `gh api .../issues/11574/comments` (the posted
+    comment and the 2026-11-18 comment permalink).
+  - `gh issue view 11572` (state and labels).
+  - `gh api repos/openjournals/joss/contents/docs/submitting.md` (clause text
+    and the rule against AI in author–editor exchanges, line 86).
+  - Crossref lookup of the ScienceDirect PII S0896627326002205.
+
 ## 2026-12-10
 
 ### JOSS desk rejection: investigation and reconsideration plan (Claude Code, Claude Opus 5.5; effort/token budget not reported)

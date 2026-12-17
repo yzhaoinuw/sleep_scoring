@@ -33,10 +33,13 @@ in `../project_overview.md` and `dash_app_cookbook.md`.
   annotations (keys 5/6) and optional EMG detection after stats-model scoring.
   Keep the experiment separate from the official branches.
 - JOSS desk-rejected `openjournals/joss-reviews#11574` on 2026-12-10 because
-  no published research uses the app yet. Verena Untiet agreed to email the
-  editor confirming her group's use. After she sends it, the maintainer posts
-  a reconsideration request on #11574; Claude checks the draft against the
-  policy. See [JOSS Paper](#joss-paper-desk-rejected-2026-12-10).
+  no published research uses the app yet. On 2026-12-11 Verena Untiet emailed
+  the editor a signed letter, and the maintainer posted a reconsideration
+  request on #11574. On 2026-12-16 Kurchin called it "a reasonable point"
+  and opened a discussion with the wider editorial team, with no timeline.
+  Do not nudge; wait for the editorial decision. Maiken Nedergaard may have
+  a paper accepted soon that cites the app. See
+  [JOSS Paper](#joss-paper-desk-rejected-2026-12-10).
 - Keep the full-path video-association fix for a later app-source-only update
   based on the published v0.17.1 package.
 - Continue the REM-within-Wake statistical-model experiment.
@@ -171,13 +174,24 @@ the NIH grant `U19NS128613`.
 
 Current plan (see the 2026-12-10 work log):
 
-- [ ] Wait for Verena Untiet's confirmation email to Rachel Kurchin
-  (rkurchin@cmu.edu), with the maintainer in cc.
-- [ ] Then the maintainer writes a reply on #11574 (no AI-written text: JOSS
-  policy). It should quote the private-workflow clause, mention the email,
-  note the roughly four-year publication lag (Deng et al. 2026 *Neuron*,
-  received in 2022), and ask for a `query scope` review, as in #11572. Allow a
-  week before nudging.
+- [x] Verena Untiet emailed Rachel Kurchin a signed confirmation letter on
+  2026-12-11.
+- [x] The maintainer posted the reconsideration request on #11574 on
+  2026-12-11
+  ([comment](https://github.com/openjournals/joss-reviews/issues/11574#issuecomment-7632729925)).
+- [x] Kurchin replied on 2026-12-16 (US time): the point is reasonable and
+  she has started a discussion with the broader editorial team; no promise
+  of when or whether there will be a clear answer.
+- [ ] Wait for the editorial team's decision. The planned 2026-12-18 nudge is
+  dropped. If several weeks pass in silence, a short courteous check-in is
+  fine. If she reopens the submission or asks for evidence, consider
+  confirmation letters from PIs of other labs (Rochester side of Project 2,
+  or Maiken Nedergaard as program lead). Each letter must state only use the
+  PI can vouch for; do not seek a letter for the channel's 30 members.
+- [ ] Maiken Nedergaard's paper, possibly accepted soon, may cite the app;
+  she has the exact citation text and link (sent around 2026-12-16). When it
+  is published, check that it cites the app and add it to the Research impact
+  statement and to the JOSS thread.
 - [ ] Collect replies from the Teams channel: manuscripts in preparation
   that used the app. Ask authors to name it in their methods, cite the concept
   DOI `10.5281/zenodo.21748494`, and post a preprint on submission. One
